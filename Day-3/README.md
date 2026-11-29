@@ -87,16 +87,6 @@ Created an agent preview using LangChain's `create_agent()`.
 
 The preview uses the chatbot's SYSTEM prompt. It currently has no tools connected.
 
-## Project Files
-
-```text
-Day3_Sweet_Crumbs_Assignment/
-│
-├── Day3_Sweet_Crumbs_Assignment.ipynb
-├── tests.csv
-└── README.md
-```
-
 ## Installation
 
 Install the required packages in Google Colab:
