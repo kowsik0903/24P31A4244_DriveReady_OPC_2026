@@ -1,0 +1,69 @@
+2026-12-02 10:31:04,919 AFC is enabled with max remote calls: 10.
+2026-12-02 10:31:30,612 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-12-02 10:31:30,616 Retrying google.genai._api_client.BaseApiClient._request_once in 1.47 seconds as it raised ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}.
+2026-12-02 10:33:18,779 AFC is enabled with max remote calls: 10.
+2026-12-02 10:33:20,174 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-02 10:33:20,200 supervisor -> heritage_support (A visitor is asking a question about the Sacred Routes.)
+2026-12-02 10:33:20,807 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-02 10:33:22,146 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-02 10:33:22,150 AFC is enabled with max remote calls: 10.
+2026-12-02 10:33:22,864 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-02 10:33:22,871 heritage_support: inquiry=None
+2026-12-02 10:33:22,872 supervisor -> FINISH (visitor answered)
+2026-12-02 10:37:13,016 AFC is enabled with max remote calls: 10.
+2026-12-02 10:37:14,441 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-02 10:37:14,457 supervisor -> heritage_support (A visitor is making an inquiry about workshop seats.)
+2026-12-02 10:37:15,200 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-02 10:37:15,834 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-02 10:37:15,842 AFC is enabled with max remote calls: 10.
+2026-12-02 10:37:16,529 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-02 10:37:16,538 heritage_support: inquiry={'name': 'Ravi', 'tier': 'epigraphy workshop', 'seats': 2, 'date': '24 Dec', 'academic': True, 'total': 2000}
+2026-12-02 10:37:16,543 AFC is enabled with max remote calls: 10.
+2026-12-02 10:37:17,242 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-02 10:37:17,247 supervisor -> opc_operations (The visitor submitted a complete inquiry with details which has not been processed yet.)
+2026-12-02 10:37:27,148 owner_approval: approved=True
+2026-12-02 10:37:27,156 opc_operations: saved and issued receipt Rs 2000
+2026-12-02 10:37:27,162 AFC is enabled with max remote calls: 10.
+2026-12-02 10:37:28,696 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-02 10:37:28,699 supervisor -> FINISH (Heritage support and OPC operations have already processed the inquiry successfully.)
+2026-12-02 10:42:03,468 supervisor -> heritage_support (initial step)
+2026-12-02 10:42:04,387 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-02 10:42:05,398 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-02 10:42:05,409 AFC is enabled with max remote calls: 10.
+2026-12-02 10:42:06,095 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-02 10:42:06,098 heritage_support: inquiry={'name': 'Ravi', 'tier': 'epigraphy workshop', 'seats': 2, 'date': '24 Dec', 'academic': True, 'total': 2000}
+2026-12-02 10:42:06,100 supervisor -> opc_operations (forced loop test)
+2026-12-02 10:42:08,295 owner_approval: approved=True
+2026-12-02 10:42:08,301 opc_operations: saved and issued receipt Rs 2000
+2026-12-02 10:42:08,303 supervisor -> opc_operations (forced loop test)
+2026-12-02 10:44:58,385 AFC is enabled with max remote calls: 10.
+2026-12-02 10:44:59,534 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-02 10:44:59,563 supervisor -> heritage_support (A visitor has submitted a registration inquiry)
+2026-12-02 10:45:00,081 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-02 10:45:00,554 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-02 10:45:01,160 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-02 10:45:01,168 AFC is enabled with max remote calls: 10.
+2026-12-02 10:45:02,344 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-02 10:45:02,350 heritage_support: inquiry=None
+2026-12-02 10:45:02,351 supervisor -> FINISH (visitor answered)
+2026-12-02 10:48:16,360 AFC is enabled with max remote calls: 10.
+2026-12-02 10:48:17,307 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-02 10:48:17,339 supervisor -> heritage_support (A visitor is submitting a ticket/registration inquiry.)
+2026-12-02 10:48:17,981 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-02 10:48:18,731 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-02 10:48:18,740 AFC is enabled with max remote calls: 10.
+2026-12-02 10:48:19,637 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-02 10:48:19,645 heritage_support: inquiry={'name': 'Priya', 'tier': 'sacred route pass', 'seats': 1, 'date': '28 Dec', 'academic': False, 'total': 500}
+2026-12-02 10:48:19,649 AFC is enabled with max remote calls: 10.
+2026-12-02 10:48:20,435 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-02 10:48:20,446 supervisor -> opc_operations (A complete inquiry exists and has not been processed yet.)
+2026-12-02 10:48:24,054 owner_approval: approved=False
+2026-12-02 10:48:24,059 decline: founder declined
+2026-12-02 10:48:24,061 supervisor -> FINISH (inquiry handled)
+2026-12-02 10:49:08,693 AFC is enabled with max remote calls: 10.
+2026-12-02 10:49:09,530 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-02 10:49:09,536 supervisor -> sthala_marketing (The owner requested a Sthala Chrono promo post.)
+2026-12-02 10:49:09,542 AFC is enabled with max remote calls: 10.
+2026-12-02 10:49:10,546 HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-02 10:49:10,561 sthala_marketing: draft post written
+2026-12-02 10:49:10,563 supervisor -> FINISH (post drafted)
